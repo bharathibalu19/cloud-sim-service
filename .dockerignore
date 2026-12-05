@@ -1,0 +1,6 @@
+out/
+.git/
+*.md
+k8s/
+aws/
+.github/
